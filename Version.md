@@ -7,7 +7,7 @@ It is required to setup a Visual Studio Marketplace service endpoint to publish 
 * **Extension ID** - Use this Extension ID 
 * **Extension Tag** - This value is appended to the Extension ID. It can be useful to create multiple versions of your extension, for example `DEV` (for your own internal development builds), `TEST` (for any private shared version of your extension) and then leave the value empty for the public marketplace version.<br/><br/>Some people use `$(Build.SourceBranchName)` to automatically inject the branch name. This can work really well when you use a GitFlow like naming pattern.
 * **Output Variable** - Will store the current version of the extension. Use this variable to set the version on the **Package and Publish VSTS Extension** task.
-* **Auto increase
+* **Auto increase** - Allows you to automatically increase the version number.
  * *None* - Returns the current version from the Marketplace
  * *Major* - Increases the Major version by 1 and resets the Minor and Patch.
  * *Minor* - Increases the Minor version by 1 and resets the Patch.
