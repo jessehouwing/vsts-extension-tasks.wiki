@@ -2,6 +2,10 @@
 
 The VSTS Extension Tasks provide a simple and quick way to setup a CI/CD pipeline for your Visual Studio Team services and TFS 2015 update 2 extensions. They provide a simple wrapper around the `tfx-cli` tool and securely store your Personal access token to the Visual Marketplace.
 
+## Install the VSTS Extension tasks to you account
+
+You can find the latest stable version of the VSTS Extension tasks on the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=jessehouwing.jessehouwing-vsts-extension-tasks).
+
 ## How-to's
 
 * [Setup Marketplace Endpoint](https://github.com/jessehouwing/vsts-extension-tasks/wiki/How-to-Setup-Marketplace-Endpoint)
