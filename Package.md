@@ -27,9 +27,9 @@ When you only package the extension it isn't required to setup a Visual Studio M
 
 ### Override - Advanced
 * **Override Type** - Specifies the type of override you want to use to override the values in the extension manifest.
- * **None** - Will not use additional overrides.
- * **Json** - Allows you to paste a snippet of JSON directly into the task configuration.
- * **File** - Will load the overrides from the specified file.
+ * *Non** - Will not use additional overrides.
+ * *Json* - Allows you to paste a snippet of JSON directly into the task configuration.
+ * *File* - Will load the overrides from the specified file.
 
 ### Advanced
 * **Bypass local validation** - Will by-pass local validation while generating the VSIX package
