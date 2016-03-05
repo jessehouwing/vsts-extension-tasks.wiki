@@ -22,6 +22,8 @@ Click *Create Token* and copy the generated token to your clipboard. Treat this 
 
 Navigate to the Services page for the VSTS project that will host your build or release definition. (You will need to create a service endpoint for each project on VSTS if you're using multiple). (`https://{YourAccount}.visualstudio.com/DefaultCollection/{YourProject}/_admin/_services`). You can find this page by navigating to your VSTS Project home page and then clicking the little cog-wheel in the upper right corner. Then navigate to the Services tab.
 
+You can also navigate to the Services page by clicking the *manage* link next to the Service endpoint field in the Build task's configuration.
+
 Click *+ New Service Endpoint* and select the *Visual Studio Marketplace* option. In the dialog that pops up enter a name for your endpoint (I tend to use my Publisher ID) and paste the Personal Access Token in the API Token box. 
 
 Save your endpoint so you can use it from the Package, Publish and Share tasks.
