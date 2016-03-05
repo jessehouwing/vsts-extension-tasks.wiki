@@ -7,3 +7,4 @@
   * [Package](https://github.com/jessehouwing/vsts-extension-tasks/wiki/Package)
   * [Publish](https://github.com/jessehouwing/vsts-extension-tasks/wiki/Publish)
   * [Share](https://github.com/jessehouwing/vsts-extension-tasks/wiki/Share)
+  * [Version](https://github.com/jessehouwing/vsts-extension-tasks/wiki/Version)
