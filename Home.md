@@ -4,9 +4,9 @@ The VSTS Extension Tasks provide a simple and quick way to setup a CI/CD pipelin
 
 ## How-to's
 
-* [Setup Marketplace Endpoint](https://github.com/jessehouwing/vsts-extension-tasks/wiki/How-to:-setup-Setup-Marketplace-Endpoint)
-* [Setup Build (CI)](https://github.com/jessehouwing/vsts-extension-tasks/wiki/How-to:-Setup-build)
-* [Setup Release (CD)](https://github.com/jessehouwing/vsts-extension-tasks/wiki/How-to:-Setup-release)
+* [Setup Marketplace Endpoint](https://github.com/jessehouwing/vsts-extension-tasks/wiki/How-to-Setup-Marketplace-Endpoint)
+* [Setup Build (CI)](https://github.com/jessehouwing/vsts-extension-tasks/wiki/How-to-Setup-build)
+* [Setup Release (CD)](https://github.com/jessehouwing/vsts-extension-tasks/wiki/How-to-Setup-release)
 
 ## Currently supported operations
 
