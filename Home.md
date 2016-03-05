@@ -4,6 +4,6 @@ The VSTS Extension Tasks provide a simple and quick way to setup a CI/CD pipelin
 
 ## Currently supported operations
 
-* Package, Publish and Share from source
-* Publish from VSIX
-* Share from VSIX or ID
+* [Package, Publish and Share from Source](https://github.com/jessehouwing/vsts-extension-tasks/wiki/Package)
+* [Publish from VSIX](https://github.com/jessehouwing/vsts-extension-tasks/wiki/Publish)
+* [Share from VSIX or by ID](https://github.com/jessehouwing/vsts-extension-tasks/wiki/Share)
