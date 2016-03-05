@@ -1,6 +1,6 @@
 The publish task can be used to publish an extension (calls `tfx extension publish` under the hood).
 
-When it is required to setup a Visual Studio Marketplace service endpoint to publish an extension.
+It is required to setup a Visual Studio Marketplace service endpoint to publish an extension.
 
 ### Configuration
 * **VSIX Path** - The path to the generated VSIX file. Can contain wildcards `**`, `*` and `?`.
