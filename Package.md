@@ -38,7 +38,7 @@ When you only package the extension it isn't required to setup a Visual Studio M
 * **Output variable** - Will store the name and location of the generated VSIX file when the task is able to successfully package or publish the extension. Use this variable to publish the vsix as a Build Artefact using the Publish Build artifact task.
 
 ### Global
-* **Service Endpoint** - Specifies the Visual Studio Marketplace service endpoint to use. See also: [How to: setup Marketplace Endpoint](https://github.com/jessehouwing/vsts-extension-tasks/wiki/How-to:-setup-Setup-Marketplace-Endpoint).
+* **Service Endpoint** - Specifies the Visual Studio Marketplace service endpoint to use. See also: [How to: setup Marketplace Endpoint](https://github.com/jessehouwing/vsts-extension-tasks/wiki/How-to-Setup-Marketplace-Endpoint).
 * **Install tfx** - Will install tfx using `npm install tfx-cli` when the build task is unable to locate `tfx.cmd` on your build agent.
 * **Update tfx** - Will update tfx using `npm update tfx-cli`.
 * **Tfx location** - Will be used to locate `tfx.cmd`. If `tfx.cmd` cannot be located and **Install tfx** is turned on, tfx will be installed to this folder. If no folder is specified tfx will be installed under the task folder of the Agent.
