@@ -1,4 +1,4 @@
-### ![Icon](https://github.com/jessehouwing/vsts-extension-tasks/blob/master/extension/Images/extension-icon.png) Introduction
+### ![Icon](https://github.com/jessehouwing/vsts-extension-tasks/blob/master/extension/images/extension-icon.png) Introduction
 
 
 
