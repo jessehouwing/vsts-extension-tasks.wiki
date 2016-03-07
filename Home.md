@@ -6,6 +6,10 @@ The VSTS Extension Tasks provide a simple and quick way to setup a CI/CD pipelin
 
 You can find the latest stable version of the VSTS Extension tasks on the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=jessehouwing.jessehouwing-vsts-extension-tasks).
 
+## Install the VSTS Extension tasks to TFS 2015 RTM or Update 1
+
+[Follow these steps](https://github.com/jessehouwing/vsts-extension-tasks/wiki/Install-on-TFS-2015) to install the VSTS Extension tasks on your TFS server.
+
 ## How-to's
 
 * [Setup Marketplace Endpoint](https://github.com/jessehouwing/vsts-extension-tasks/wiki/How-to-Setup-Marketplace-Endpoint)
