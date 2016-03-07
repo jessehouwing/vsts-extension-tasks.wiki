@@ -1,7 +1,7 @@
 If you want to use these tasks on TFS 2015 RTM or update 1, you can't use the extension from the marketplace. Instead you'll need to install the tasks individually. The process is simple:
 
 ```
-git clone https://github.com/jessehouwing/vsts-tfvc-tasks.git
+git clone https://github.com/jessehouwing/vsts-extension-tasks.git
 
 npm install tfx-cli
 
