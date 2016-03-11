@@ -1,4 +1,5 @@
  * [Home](https://github.com/jessehouwing/vsts-extension-tasks/wiki)
+ * [Provide feedback or log issues](https://github.com/jessehouwing/vsts-extension-tasks/wiki/How-to-file-an-issue)
  * How-to's
   * [Setup Marketplace Endpoint](https://github.com/jessehouwing/vsts-extension-tasks/wiki/How-to-Setup-Marketplace-Endpoint)
   * [Setup Build](https://github.com/jessehouwing/vsts-extension-tasks/wiki/How-to-Setup-build)
