@@ -18,6 +18,7 @@ You can find the latest stable version of the VSTS Extension tasks on the [Visua
 
 ## Currently supported operations
 
+* [Install from VSIX or by ID](https://github.com/jessehouwing/vsts-extension-tasks/wiki/Install)
 * [Package, Publish and Share from Source](https://github.com/jessehouwing/vsts-extension-tasks/wiki/Package)
 * [Publish from VSIX](https://github.com/jessehouwing/vsts-extension-tasks/wiki/Publish)
 * [Share from VSIX or by ID](https://github.com/jessehouwing/vsts-extension-tasks/wiki/Share)
