@@ -1,6 +1,6 @@
 The share task can be used to share an extension (calls `tfx extension share` under the hood).
 
-It is required to setup a Visual Studio Marketplace service endpoint to publish an extension.
+It is required to setup a Visual Studio Marketplace service endpoint to share an extension.
 
 ### Configuration
 * **Share Using**
