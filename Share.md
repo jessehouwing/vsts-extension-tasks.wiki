@@ -14,6 +14,7 @@ It is required to setup a Visual Studio Marketplace service endpoint to share an
 
 ### Advanced
 * **Bypass local validation** - Will by-pass local validation while generating the VSIX package
+* **Additional arguments** - Allows you to pass any additional command line arguments to the call(s) to TFX.
 * **Preview** - Will not make any calls to the marketplace, instead it just logs the command it would issue to the console. While this extension is in preview, the default value will remain `true`.
 
 ### Global
