@@ -34,6 +34,7 @@ When you only package the extension it isn't required to setup a Visual Studio M
 ### Advanced
 * **Bypass local validation** - Will by-pass local validation while generating the VSIX package
 * **Localization root** - Will use this as root folder for localization files.
+* **Additional arguments** - Allows you to pass any additional command line arguments to the call(s) to TFX.
 * **Preview** - Will not make any calls to the marketplace, instead it just logs the command it would issue to the console. While this extension is in preview, the default value will remain `true`.
 * **Output variable** - Will store the name and location of the generated VSIX file when the task is able to successfully package or publish the extension. Use this variable to publish the vsix as a Build Artefact using the Publish Build artifact task.
 
