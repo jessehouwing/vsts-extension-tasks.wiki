@@ -1,3 +1,5 @@
+![Icon](https://github.com/jessehouwing/vsts-extension-tasks/blob/master/extension/images/extension-icon.png) 
+
  * [Home](https://github.com/jessehouwing/vsts-extension-tasks/wiki)
  * [Provide feedback or log issues](https://github.com/jessehouwing/vsts-extension-tasks/wiki/How-to-file-an-issue)
  * How-to's
